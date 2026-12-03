@@ -24,7 +24,7 @@ Section: 9 - Silicon
 ## Quarter 2
 
 ### SG 8: Encapsulation
-### [Click here to view my Encapsulation Activity}(https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q2/sg8_encapsulation.py)
+### [Click here to view my Encapsulation Activity](https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q2/sg8_encapsulation.py)
 ### [Click here to view the output](https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q2/sg8_encapsulation.md)
 
 ### SG 9: Inheritance
