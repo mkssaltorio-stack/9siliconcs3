@@ -1,17 +1,24 @@
-# 9siliconcs3
+# Computer Science Activities
 
-### Name: Mateo Keith S. Saltorio
+## Student Information
 
-### Section: 9 - Silicon
+Name: Mateo Keith S. Saltorio
 
-## My Projects ##
+Section: 9 - Silicon
 
+# Quarter 1
+
+## Activities
+
+### Computational Thinking Skills
 ### [Click here to view my ctskills activity](https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q1/ctskillsSALTORIO)
 
+### Chinese Zodiac
 ### [Click here to view my zodiac activity](https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q1/zodiacSiliconSALTORIO.py)
 
-### [Click here to view my oop activity](https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q1/ila_oop.md)
+### OOP Activities
+### [Click here to view my OOP ILA](https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q1/ila_oop.md)
+### [Click here to view my OOPactivity1](https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q1/MyOOPseedSystem/classObjectUml.md)
+### [Click here to view my OOPactivity2](https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q1/MyOOPseedSystem2/classAttributesMethods.md)
 
-### [Click here to view my oopACT activity](https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q1/MyOOPseedSystem/classObjectUml.md)
-
-### [Click here to view my oopACT2 activity](https://github.com/mkssaltorio-stack/9siliconcs3/blob/main/q1/MyOOPseedSystem2/classAttributesMethods.md)
+## Quarter 2
